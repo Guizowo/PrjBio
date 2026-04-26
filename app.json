@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "prjBio",
-    "slug": "prjBio",
+    "name": "Prjbio",
+    "slug": "Prjbio",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,11 +16,13 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.bioquest.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": ["android.permission.FOREGROUND_SERVICE"]
     },
     "web": {
       "favicon": "./assets/favicon.png"
